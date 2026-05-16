@@ -128,6 +128,9 @@
         const fillLight = new THREE.PointLight(0x6688aa, 0.4);
         fillLight.position.set(4, 3, 5);
         scene.add(fillLight);
+        const extraLight = new THREE.PointLight(0xffaa66, 0.3);
+        extraLight.position.set(2, 3, 2);
+        scene.add(extraLight);
 
         // 地面和网格
         const grid = new THREE.GridHelper(28, 20, 0x88aaff, 0x335588);
