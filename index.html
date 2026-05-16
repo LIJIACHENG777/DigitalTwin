@@ -176,7 +176,7 @@
             addLabel(name, x, h+0.5, z);
         }
 
-        addBuilding(-3.5, -2.5, 2.2, 1.8, 2.2, 0xbd8a5a, '📖 图书馆', '藏书30万册，自习区');
+        addBuilding(-3.5, -2.5, 2.2, 1.8, 2.2, 0xbd8a5a, '📖 树人de图书馆', '藏书30万册，自习区');
         addBuilding(2.8, -2, 2.0, 1.6, 2.0, 0x8aac7a, '🏫 教学楼A', '多媒体教室');
         addBuilding(0, 3.2, 2.5, 2.0, 2.5, 0xccaa88, '🏛 行政楼', '办公中心');
         addBuilding(4.5, 2, 1.8, 1.2, 1.8, 0xaa8866, '🍽 食堂', '三层餐厅');
@@ -185,7 +185,7 @@
         // ----- 2. 道路 (简单扁立方) -----
         function addRoad(x, z, len, wid, rotY) {
             const road = new THREE.Mesh(
-                new THREE.BoxGeometry(len, 0.1, wid),
+                new THREE.BoxGeometry(len, 0.11, wid),
                 new THREE.MeshStandardMaterial({ color: 0x555555, roughness: 0.6 })
             );
             road.position.set(x, -0.02, z);
