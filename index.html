@@ -293,7 +293,7 @@
         // 动画循环 (风车旋转)
         function animate() {
             requestAnimationFrame(animate);
-            blades.rotation.z += 0.02;
+            blades.rotation.z += 0.04;
             controls.update();
             renderer.render(scene, camera);
             labelRenderer.render(scene, camera);
